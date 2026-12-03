@@ -18,6 +18,9 @@ try {
         PDO::ERRMODE_EXCEPTION
     );
 
+    // Philippine time for NOW()/CURRENT_TIMESTAMP (managed MySQL servers run on UTC).
+    $pdo->exec("SET time_zone = '+08:00'");
+
 } catch (PDOException $e) {
 
     die("Database connection failed: " . $e->getMessage());

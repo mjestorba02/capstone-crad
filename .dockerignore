@@ -1,5 +1,5 @@
 .git
-vendor
+/vendor
 config/mail.local.php
 .env
 CRADRevised.docx

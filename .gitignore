@@ -3,7 +3,7 @@ config/mail.local.php
 .env
 
 # Installed by composer during the image build
-vendor/
+/vendor/
 
 # Runtime data
 storage/backups/*
