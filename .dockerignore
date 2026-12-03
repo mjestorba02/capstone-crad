@@ -1,0 +1,8 @@
+.git
+vendor
+config/mail.local.php
+.env
+CRADRevised.docx
+CRADRevised.pdf
+docs
+storage/backups/*.sql

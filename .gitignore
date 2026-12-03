@@ -1,0 +1,25 @@
+# Secrets (production uses HostForge environment variables)
+config/mail.local.php
+.env
+
+# Installed by composer during the image build
+vendor/
+
+# Runtime data
+storage/backups/*
+!storage/backups/.htaccess
+Uploads/**/*
+!Uploads/*/
+!Uploads/**/.htaccess
+!Uploads/Prof.jpg
+
+# Client documents (not part of the application)
+CRADRevised.docx
+CRADRevised.pdf
+docs/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
